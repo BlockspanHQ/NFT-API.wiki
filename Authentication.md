@@ -1,0 +1,1 @@
+All endpoints require use of an API Key which can be obtained by registering on the BlockSpan portal. Every request must include this key and passed within the request header as follows: x-api-key: {API_KEY}
