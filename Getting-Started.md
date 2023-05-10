@@ -1,0 +1,1 @@
+To get started, create a free [BlockSpan Account](https://www.blockspan.com/). You will be assigned the Developer plan and receive an API key automatically.
